@@ -1,0 +1,3426 @@
+fileFormatVersion: 2
+guid: 57c18622de6f7c64f9492066d7c654a7
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 410
+        width: 58
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b05cf8f280586fc438c4ff6b09481259
+      internalID: 360524264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 408
+        width: 41
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcf164017f14fb746bbeb087d3244fd5
+      internalID: -1676137045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_2
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 414
+        width: 57
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbc097007f12b904c96c03bba8173766
+      internalID: -1645469235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_3
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 397
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d7c0e13995b3934fa3d30b8d845249e
+      internalID: -319105454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_4
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 406
+        width: 50
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 642b79ea19f2c1046bb4b23b6f433d3d
+      internalID: 1738887447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_5
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 403
+        width: 46
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c1a31068bb0517429f8cb6aa4fa2a5e
+      internalID: 1341184539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_6
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 421
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51c3c68efa2789b46b563e8a35aa43f0
+      internalID: 264268803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_7
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 419
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e00e3719e228af444a35247481273be7
+      internalID: 420642420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_8
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 404
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23e62682eb0875e4ba0359754d43dbc0
+      internalID: 1346004631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_9
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 404
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58ebd0ab4e5280c4f8d6a95ac644c80a
+      internalID: 1383998458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_10
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 404
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab841fb368e85c5499e894b900314531
+      internalID: 1066419545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_11
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 404
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6139c47069e0e914b8c737952f2d884a
+      internalID: 1641018485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_12
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 404
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96a721b1790829941bcb91429bdb0a15
+      internalID: 1315256278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_13
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 404
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 234fb42828d21cd439ba581b60fb2301
+      internalID: 597459769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_14
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 404
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e1e66aa33b87484b97dd229f155efe0
+      internalID: 508134316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_15
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 393
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d096b13d45bee247ae461c8e232570f
+      internalID: 1564091454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_16
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 393
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c38210456d611304aaa8cb54630ab8dc
+      internalID: -1657289618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_17
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 393
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09c32bfea01bd1347bff3f5c3eea041c
+      internalID: -846783102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_18
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 393
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc5a083726470e74cadeef851b86d495
+      internalID: 1059628723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_19
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 393
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59913cfc3cea53e4d9b2d90807f7c567
+      internalID: 1894139451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_20
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 393
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a8b9537dc7a36944b4edb34bc3c7b94
+      internalID: -562844043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_21
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 347
+        width: 56
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d911d98d3a3a8d46aeaca8365d24a05
+      internalID: -1376808062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_22
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 354
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de9adc95d7c814446b7b59b1f87faedb
+      internalID: 326295845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_23
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 354
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0335dedcb9e672043af1a9e1815f2102
+      internalID: -540116668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_24
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 357
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7907c41193b923144a5a1ff4b4e5b85a
+      internalID: -1994915907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_25
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 354
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09db8340d9e66e94fa275cf8dc4473f8
+      internalID: 723043651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_26
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 357
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1087b502dcf9311448275ade150ea135
+      internalID: 1747908261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_27
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 357
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92656602fccfdcc42be4ae4906a38cd0
+      internalID: -437234240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_28
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 357
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3fbf7320a9bebb4aaf81312e66a0f71
+      internalID: 2070006987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_29
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 357
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38c3a7b47a921db41ab96dbe02cb293c
+      internalID: 313639437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_30
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 357
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c68e9e90d9e79e243b63092595a89182
+      internalID: -17244513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_31
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 313
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0af543582d723b43ae24fdd95e85f82
+      internalID: -1489595180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_32
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 316
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db075458a93fbca4d87aca6e10f0b5ac
+      internalID: 158171811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_33
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 313
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92cb1408e06cdd8428161c84d9e97e59
+      internalID: -1423314908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_34
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 311
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcbdb29275c4faa40aad79fe0e2919f9
+      internalID: 76044206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_35
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 318
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb8ca6b39fce72249b8df065eac15fec
+      internalID: 1610880421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_36
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 318
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f66d56b3bc991a949a91f7d58a047211
+      internalID: -1085181499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_37
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 318
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60f5736ce1e3e1646abd34326d293de6
+      internalID: -599789080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_38
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 318
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46eb0b50ae9386c4b84877d2f2023944
+      internalID: -2060703194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_39
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 278
+        width: 54
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e69758055a15b6640917cbe173002841
+      internalID: 1076700524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_40
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 270
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b026b9b4b43cbe4ab62382337d49606
+      internalID: -1771760848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_41
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 275
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7174d812591bf984cbbfe9045ba25f98
+      internalID: -919417753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_42
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 277
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b743c0bc7f20ef4f934e3b392c629fc
+      internalID: -422472133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_43
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 269
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85d8664b2f23f6e49a0dbed633733d3a
+      internalID: -774478564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_44
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 282
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9984d3db8b398c5408b7ae391dd93689
+      internalID: -1991965612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_45
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 282
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 076dfa846dec9dc40acfe8a10bfbd271
+      internalID: -453452666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_46
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 282
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11e381696a0f4da42b33a6514d198ba3
+      internalID: -1986397827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_47
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 282
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9f576ee584e8ff438a7522a4f3c50de
+      internalID: -2117198166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_48
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 282
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00ee7acd174084a4ab3abff0b3f4aa23
+      internalID: 230919264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_49
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 236
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e81c571c73f1a614c86a401dc4ac4fac
+      internalID: 961285313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_50
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 234
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 468470cc89150dd4ea9f26a7e7fe5f6f
+      internalID: -1714034316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_51
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 234
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ed0a330174b2be4fbeb856b7cebf4a1
+      internalID: -1044588203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_52
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 241
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e77b369807b3d147ad9a139bf1d4414
+      internalID: -2060600512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_53
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 241
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13bd04572ce9ffc4489f6fceb27c29b4
+      internalID: -1969019296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_54
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 241
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf86755c4d568cb438a9e65bf9e20a71
+      internalID: 1576319328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_55
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 241
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a433b1cc8c413a64a950e1dcc5c79db9
+      internalID: -1280462236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_56
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 241
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 537a1b9becb7d9a4bbf77299b6d22b5e
+      internalID: -1667507901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_57
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 237
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51d20d6a58336c844b08fe99a200114d
+      internalID: -888107558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_58
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 211
+        width: 53
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 140adf7e706d76a428652c4e9a82a03c
+      internalID: -569019799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_59
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 195
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09c039f204d88cf42963826907bc6f1e
+      internalID: -1541583574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_60
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 193
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12127b90f01f829488bbfcae9ebfc6b5
+      internalID: -153414557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_61
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 193
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8969d5ff68f82fa46909745d1582fe38
+      internalID: 1648893601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_62
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 201
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26ef7e2c9f3cb3747a67a23e2c3d709d
+      internalID: -146473022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_63
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 202
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b43250e60f47fdf488b6f622150a96c5
+      internalID: 1420607918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_64
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 202
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c26c00fbca43c24984167f09317c1ec
+      internalID: 787271804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_65
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 202
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fce2335dc13bcf241b194982b8a30000
+      internalID: 1826043569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_66
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 202
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c2190a8ab0285042952a233a5f9ac03
+      internalID: 2098177168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_67
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 203
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cea07514006d8d428e138de21b5044b
+      internalID: 1308719128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_68
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 202
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d65446832be29740b7934dcdf062417
+      internalID: 362143183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_69
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 202
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb1d75af00c4612439d5af9a482ca23c
+      internalID: -1956687056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_70
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 168
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ec2ddaaa91c0514d8d19905174f0aa0
+      internalID: 1536394005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_71
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 169
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e26f8a91c1b002d41b6df1478c20db83
+      internalID: 1278139039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_72
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 169
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e39e759f6df74984a81a8d952e9560d1
+      internalID: 64524944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_73
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 181
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08fc0ba30952e17439a2f8114a5a70a6
+      internalID: -1834932157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_74
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 181
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3341c37fa50677143936c7e9c62deff0
+      internalID: -466428194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_75
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 181
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17c5db5a32f13594180553d33cea441c
+      internalID: -457901544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_76
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 181
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9864c1f183d21a241b883d34512f4166
+      internalID: 7072493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_77
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 181
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dca73afc1f54797429c09fc9531e4f54
+      internalID: 820754327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_78
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 154
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e88d1d812d170184c9aad2cf08177453
+      internalID: 2030085608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_79
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 149
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53ee63e60f94c734abb6d9341920767e
+      internalID: -517368678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_80
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 152
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38bcd3e2ea7fc5140b443aa916b52b61
+      internalID: -2117456416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_81
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 149
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 746918aaceff96544be3f0d7b613e1ce
+      internalID: -1650310824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_82
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 174
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01a218ae9ce923f419f0c86b961afd23
+      internalID: 1159483949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_83
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 173
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1154f0f3d3a811f4c95a58e2de848bbc
+      internalID: -1650537311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_84
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 174
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b27b501b10e9d9408924debee7561f2
+      internalID: -1415087017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_85
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 174
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 552bc681e2580b542b48c3e9e8f1b211
+      internalID: -323114557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_86
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 174
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fe7f442a8d771b41926f1811f9ab9aa
+      internalID: -374028633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_87
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 150
+        width: 58
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dff0e04103e5014bb163f8ee4fd3360
+      internalID: -2035798432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_88
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 135
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f415bca28498d8438969ca8c864ac0b
+      internalID: 1344038801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_89
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 137
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecbdc24996f36974f9bb3b8fa9789bf0
+      internalID: 1904459910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_90
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 137
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbaba6c8844bd7a439e66acfcf1ff069
+      internalID: -757737401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_91
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 149
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fd7ffd38dba98c45926bac2f445a288
+      internalID: 1344876177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_92
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 149
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8056343a9fa6c4847b253022172154f2
+      internalID: 33172243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_93
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 149
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5772f7675e134b34f9bc148384253745
+      internalID: 811162775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_94
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 135
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f35cb63e8bb6a3c4fb7a39f4943b0391
+      internalID: 232099513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_95
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 140
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bac299f732b76aa43ae7bb7137d9f044
+      internalID: -1108839744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_96
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 140
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d49c1f2cb98a8047b3561b1fda53cd6
+      internalID: -142043208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_97
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 141
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 302be9badf554f5449d731a09cc0449b
+      internalID: -2005305209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_98
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 110
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d33b487c5d0090e479b5fa20b416cddc
+      internalID: 243952644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_99
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 110
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cd22a1b3a0edbe4fab145e1580ad046
+      internalID: -1730061298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_100
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 105
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b876a3a45a4d4444e9efe83b496f2a7b
+      internalID: 216258072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_101
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 102
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aebe375ee483a95498d484fe30b8eb1b
+      internalID: -1951314126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_102
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 103
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed4578d1acd61664b93d260afac40796
+      internalID: 894082804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_103
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 103
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdb20173327ef7847a24c452064807c2
+      internalID: 309073103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_104
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 116
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da42cc2f255aff741a9ebefe41a783b4
+      internalID: 882135154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_105
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 102
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 802f218b2719b074283b4f0eb608084c
+      internalID: 1596486395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_106
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 103
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b847a960fbabed547923b7610f31b67a
+      internalID: -451570485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_107
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 103
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c74fd6ab3bf5c7d46ac313a588a55ec0
+      internalID: 459805401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_108
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 105
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d73a3b7da6cb0ba40a667256dbcad473
+      internalID: -918977290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_109
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 87
+        width: 41
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90bd620aee103f740bb27dc2324fe1d3
+      internalID: 516506880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_110
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 108
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d248800ed2ee0dc4780aa340f06d757f
+      internalID: 962989944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_111
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 67
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f2e42a4cb2abcc4b9da0a7f0922b478
+      internalID: 1383791830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_112
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 70
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb2fe310bbd4a3b4dbd85b0f0d72823a
+      internalID: 1298347684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_113
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 67
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f016c0f1656628f44b5fc735ad3a36ec
+      internalID: -1135214661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_114
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 64
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cbec08e59e23294b92ae6da6c6a99f8
+      internalID: -350683975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_115
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 69
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a99f1ea3cd981d449bc8e82f711456f
+      internalID: -1590537470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_116
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 70
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76252ce72ddf72448a0dfd2f2e2b9fc5
+      internalID: -1832325829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_117
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 83
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf4a568a08a12214c8e9210b2e714565
+      internalID: -1263289102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_118
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 69
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c84f195e28b4ed41b39f70855b9dd67
+      internalID: 1814843912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_119
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 70
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6660b093d2b45e43833cf41c6ca3703
+      internalID: -1858141194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_120
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 72
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7f0cbe0dfcb1e04b93918ce6c11804e
+      internalID: -877201595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_121
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 70
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 428bde1f30d621045a59a9e09dfee735
+      internalID: 1497073327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_122
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 74
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a95591d26468a3743b8c91040217681b
+      internalID: 777559659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_123
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 26
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6388942fc19d794cafeb22fc9cfec7c
+      internalID: 10647692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_124
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 29
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e5c214a7c23eb04483204ad535dfc06
+      internalID: -987253982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_125
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 26
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e7e2c5a2f904bd418cf5cfa12e9308f
+      internalID: 329088846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_126
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 23
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cac6ec5a497943499bb1e49d8b29e11
+      internalID: 72621880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_127
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 36
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a97d42ec7655184383c8a857f57a92b
+      internalID: 286706124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_128
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 37
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe08d9805e411494bb21222cc0832c78
+      internalID: 1482588733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_129
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 49
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f7a0280cfd933a429a4657b594858c8
+      internalID: 662022397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_130
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 50
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 173b6cf017711eb4fba00c309be15473
+      internalID: -1331835074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_131
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 36
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67466a0e47c70734f913ec3c55ac7c33
+      internalID: 70753836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_132
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 37
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a0b35dbf188a0149be84919d67803b2
+      internalID: 2052177159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_133
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 42
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d78ec1ac58cadb48b6210e06a7f0676
+      internalID: 1572044247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_134
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 41
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 109eca00842f01b42a7659a08532906e
+      internalID: -214527201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_135
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 17
+        width: 54
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b63c635eea1f07438340579111ec940
+      internalID: 1298302059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_136
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 3
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fb59e256ca4cbd4db7435ef56da2e5e
+      internalID: -241945894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_137
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 5
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5308facc4f62854992d551e6014d9c0
+      internalID: -755633840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_138
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 16
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0fdc33ac8404bd41bbd9da6bd09c12b
+      internalID: 1904333312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_139
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 17
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a920e28c30952f94190378adf85d6a5a
+      internalID: -67689581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_140
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 3
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa5dae53960d5224aad0746367aa281b
+      internalID: 747296215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_141
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 4
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98dd21409afc9244fb6133c2f6936cc5
+      internalID: 634253720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_142
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 9
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d724763065110be45a68be62fdff19b9
+      internalID: 79682801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters -
+        Biker (Level Editor)_143
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 9
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61768de46ad4c0746b218ef145185878
+      internalID: -709565118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_0: 360524264
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_1: -1676137045
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_10: 1066419545
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_100: 216258072
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_101: -1951314126
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_102: 894082804
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_103: 309073103
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_104: 882135154
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_105: 1596486395
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_106: -451570485
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_107: 459805401
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_108: -918977290
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_109: 516506880
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_11: 1641018485
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_110: 962989944
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_111: 1383791830
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_112: 1298347684
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_113: -1135214661
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_114: -350683975
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_115: -1590537470
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_116: -1832325829
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_117: -1263289102
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_118: 1814843912
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_119: -1858141194
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_12: 1315256278
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_120: -877201595
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_121: 1497073327
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_122: 777559659
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_123: 10647692
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_124: -987253982
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_125: 329088846
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_126: 72621880
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_127: 286706124
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_128: 1482588733
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_129: 662022397
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_13: 597459769
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_130: -1331835074
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_131: 70753836
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_132: 2052177159
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_133: 1572044247
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_134: -214527201
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_135: 1298302059
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_136: -241945894
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_137: -755633840
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_138: 1904333312
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_139: -67689581
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_14: 508134316
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_140: 747296215
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_141: 634253720
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_142: 79682801
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_143: -709565118
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_15: 1564091454
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_16: -1657289618
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_17: -846783102
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_18: 1059628723
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_19: 1894139451
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_2: -1645469235
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_20: -562844043
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_21: -1376808062
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_22: 326295845
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_23: -540116668
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_24: -1994915907
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_25: 723043651
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_26: 1747908261
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_27: -437234240
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_28: 2070006987
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_29: 313639437
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_3: -319105454
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_30: -17244513
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_31: -1489595180
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_32: 158171811
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_33: -1423314908
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_34: 76044206
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_35: 1610880421
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_36: -1085181499
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_37: -599789080
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_38: -2060703194
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_39: 1076700524
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_4: 1738887447
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_40: -1771760848
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_41: -919417753
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_42: -422472133
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_43: -774478564
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_44: -1991965612
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_45: -453452666
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_46: -1986397827
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_47: -2117198166
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_48: 230919264
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_49: 961285313
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_5: 1341184539
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_50: -1714034316
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_51: -1044588203
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_52: -2060600512
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_53: -1969019296
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_54: 1576319328
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_55: -1280462236
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_56: -1667507901
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_57: -888107558
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_58: -569019799
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_59: -1541583574
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_6: 264268803
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_60: -153414557
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_61: 1648893601
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_62: -146473022
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_63: 1420607918
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_64: 787271804
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_65: 1826043569
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_66: 2098177168
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_67: 1308719128
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_68: 362143183
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_69: -1956687056
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_7: 420642420
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_70: 1536394005
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_71: 1278139039
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_72: 64524944
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_73: -1834932157
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_74: -466428194
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_75: -457901544
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_76: 7072493
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_77: 820754327
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_78: 2030085608
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_79: -517368678
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_8: 1346004631
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_80: -2117456416
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_81: -1650310824
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_82: 1159483949
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_83: -1650537311
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_84: -1415087017
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_85: -323114557
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_86: -374028633
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_87: -2035798432
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_88: 1344038801
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_89: 1904459910
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_9: 1383998458
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_90: -757737401
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_91: 1344876177
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_92: 33172243
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_93: 811162775
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_94: 232099513
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_95: -1108839744
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_96: -142043208
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_97: -2005305209
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_98: 243952644
+      PC _ Computer - Hotline Miami 2_ Wrong Number - Playable Characters - Biker (Level Editor)_99: -1730061298
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

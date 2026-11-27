@@ -1,0 +1,5570 @@
+fileFormatVersion: 2
+guid: 832587f66dfcece4fbbcd556cb7b9ef2
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rmCrimeScene2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 386
+        width: 4
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb01f4353f3a224448eed872bf47728e
+      internalID: -789922877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 386
+        width: 41
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fec7d84b9ac5ed46b3ee0199c5907f2
+      internalID: -878207731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_2
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 482
+        width: 40
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6bfa080dd12a0d48b550292e76b19ef
+      internalID: 1179460024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 461
+        width: 61
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c91fee92ece0364380d2c8b0532ce1a
+      internalID: 681224496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_4
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 567
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d213dfe4280164408d1360c58e19480
+      internalID: -724188485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_5
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 571
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 038f1ec2f1c9e71488411afef6ac8b49
+      internalID: -1939563200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_6
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 581
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cba5fc67a23a8cb47bf9e06a3dbca6c5
+      internalID: -212001962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_7
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 581
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3eb56d2a3376394cb7034a86de3b26f
+      internalID: 1916375503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_8
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 571
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03fc6ba711a7919418c87a477f47cbbb
+      internalID: 499253771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_9
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 423
+        width: 88
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9e23c81c8c46f24097a14e4bb36fcc2
+      internalID: 1740412630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_10
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 567
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19e56f1b43a6ff4459856d795d210798
+      internalID: -658329579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_11
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 548
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88ced4d661f3e854a8f1d142bde9ef21
+      internalID: -1492569433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_12
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 562
+        width: 8
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3088c10e69e4894b8aed2086d1ff487
+      internalID: -1067732984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_13
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 549
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38a05c578d6b7ed4bbdbb853cccd65bd
+      internalID: 1990860260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_14
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 564
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a3ff5a65d3c376419cc63b5d4bd6415
+      internalID: -654117320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_15
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 567
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5fd36887738f264880f441962adc1b9
+      internalID: 1417105111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_16
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 556
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2b6df8a5bc758c40b11d158563257a1
+      internalID: 1048905897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_17
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 550
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5aa8309b917d0245b042c5ac0d90a20
+      internalID: -144034175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_18
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 564
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9df25ea662a5ea341bfe1af56124b491
+      internalID: 954900200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_19
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 549
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e824cc1a7d7a5284f90a47d6690e4043
+      internalID: 1636111708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_20
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 563
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61ad825099a3d154fba0aefa66288e1a
+      internalID: -1248622350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_21
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 549
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70264200abd49b742b5b953dda5b730c
+      internalID: -954987906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_22
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 549
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bc355c49210880418fec84399a54296
+      internalID: 1201486104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_23
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 563
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4189862bb34962445a4f7950ef968c57
+      internalID: 1097975776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_24
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 549
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b25763008a741e14a93808a6eeaa7d44
+      internalID: 1716799267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_25
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 549
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 2, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4663eb8eff73a04418e5aa1e857f740e
+      internalID: 583658062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_26
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 564
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7baf0bc52a30ff458bd978d2b371658
+      internalID: -1993237625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_27
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 556
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adc3dc4efd0a65540bb059da75f06252
+      internalID: 338795858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_28
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 567
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adc2d3564fc594545bd4448c10cfab8a
+      internalID: -845353762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_29
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 549
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4c83aec78462d64e834d8e494059e6c
+      internalID: -1601715318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_30
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 564
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5ff10eefb0fbf042955478964f45ab0
+      internalID: -1624942579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_31
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 547
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f14d642826dc06a46a9e229202ffacae
+      internalID: 1458615935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_32
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 530
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 361e131e24b45754aa776d41fee81a16
+      internalID: 1907148096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_33
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 532
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48df6c24f16ca914ab35cc37b94b0f3d
+      internalID: -2012841334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_34
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 535
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccfe5e54ff48cfa40b008b32e0b7a301
+      internalID: -1241846651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_35
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 533
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64a702f38344d27459629a52ba9df57d
+      internalID: -1259515260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_36
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 533
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ca99990f8e37b64d8e10b224ad22b9d
+      internalID: -2071900251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_37
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 531
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90985d7acef24d24dbd69b32bafae718
+      internalID: -1546814541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_38
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 582
+        width: 6
+        height: 6
+      alignment: 9
+      pivot: {x: 0.4305725, y: 0.47685894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7adc0a51d3d968d43823cece2db73147
+      internalID: -1465714053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_39
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 579
+        width: 12
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 629de9e4ea3d74b4dbd08d64ae28f0e1
+      internalID: 2021437619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_40
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 584
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a91fd94eff592a46aa6a3f775b72a83
+      internalID: 923850031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_41
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 531
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7be0e1c8db8bb14b89a30f0e41a95f9
+      internalID: 2011099034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_42
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 583
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70f212113dcf5834b8e6e95516999a8d
+      internalID: -159800730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_43
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 533
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03cbf2b1f99bc5f439fb873733cec341
+      internalID: 929071171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_44
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 533
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9766f19298d7e574ebb149c4da755f96
+      internalID: -1874766025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_45
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 535
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab7b3b710b47cf344872121999ae122c
+      internalID: -2144689313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_46
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 532
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55a01481fc237084589aecb153657f97
+      internalID: 1235272338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_47
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 516
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b22f1530eb5aea4e877dd24269efade
+      internalID: 220834334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_48
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 519
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5607f34ed270f114fbb808a5badd8d29
+      internalID: -1060888980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_49
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 516
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e7a2ef778728ea44b3c292c396915c8
+      internalID: -847896130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_50
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 500
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fef0bba253c4184d958b4706a7d31f4
+      internalID: 769000007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_51
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 516
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18ab035a8cd83194b947e86580ab09bc
+      internalID: 993765978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_52
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 578
+        width: 11
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a06aa09e4a7db646aee29b11d2b45a6
+      internalID: 469113980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_53
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 592
+        width: 10
+        height: 1
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb29a342cc73e1340851e5bfa7fabfaf
+      internalID: -1006121135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_54
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 582
+        width: 3
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c61b473088aab044582c1b6b69859974
+      internalID: 645103227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_55
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 500
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69a3a2d33a402c7408325c59525b5e1f
+      internalID: 2092250336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_56
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 516
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8629163b2e9f694da7c705526fd0255
+      internalID: -53489469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_57
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 519
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a70af45ec525884286821b469e8223b
+      internalID: 308239133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_58
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 516
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c139d8dba5078341b1e5d3f2594e219
+      internalID: -2041586151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_59
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 497
+        width: 8
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57322e46f3159c543b7f9db71e99b8ed
+      internalID: 857190624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_60
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 589
+        width: 8
+        height: 2
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5671deeda264604abe6c1bb9aeaf81d
+      internalID: -420930212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_61
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 516
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81cddfcaef9da524ca0af4bc530ec78c
+      internalID: -86959601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_62
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 501
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2d5f1d81fb9e3f47ae4ff4f3d837e46
+      internalID: 136391043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_63
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 503
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67706c40e7cdf4348825ca8c7b098765
+      internalID: -863275553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_64
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 500
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a61572e1bee4824da871dadf9ad5b79
+      internalID: -2082496472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_65
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 499
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb00c66e20354b44f944974e07077a70
+      internalID: 1586141631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_66
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 500
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32fd074b9cf0edf4480c81110b2becde
+      internalID: 1132938426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_67
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 500
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41a4c0ea29737d941b9c4591e23d9d80
+      internalID: 511793357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_68
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 499
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b71967afcb41684996309af93f7e9a8
+      internalID: 1330281290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_69
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 500
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8a82eebfb84fef4b808667aed50c9d1
+      internalID: -1770796798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_70
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 503
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a35660376ec2b1b4dbb4cb0bf9261a85
+      internalID: -291619206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_71
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 484
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 666d9d98b53f28f42bf748d08d639364
+      internalID: 525352895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_72
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 485
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb22c151c242e4e4fafa8c05dc623be4
+      internalID: 854547061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_73
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 492
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8037d56877cff7d42a6b4dea60a58615
+      internalID: -1260070533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_74
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 491
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf0ca0e273c94f24d908d0b303b9b46c
+      internalID: 1524122561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_75
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 484
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed11c76bfed521347a118b277a2b84c9
+      internalID: 747591085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_76
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 483
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1dc18e4cdd338c46a6f1c5f14bec1fa
+      internalID: 93042124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_77
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 483
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f1feabfebe11154ea1c53427184f9ae
+      internalID: -947982588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_78
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 484
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e27f5f192aebb0946b855deebf546f21
+      internalID: 410115665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_79
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 491
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 811622f8023323344be6d26adcc9cb26
+      internalID: 886503889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_80
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 485
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 808ece609eb64f5448981678fe4c86d1
+      internalID: -1621927270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_81
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 492
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2d92f46fd0cf7148b45707de23779c2
+      internalID: -1351925219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_82
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 484
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8931d2484e5f2474d9ed9cbd07ea84b6
+      internalID: -1208833907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_83
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 485
+        width: 9
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5194e0e8d141c047afd0cb0da35c3a5
+      internalID: 734837322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_84
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 485
+        width: 9
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4c95536ec4a09c4ca04cf0fc01f02c2
+      internalID: -1958333279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_85
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 456
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bcd54b02ed053d4890d3f7c64be8b33
+      internalID: -1670977832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_86
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 456
+        width: 4
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e6cc11ec9729424b89b4abe907d4572
+      internalID: 384920680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_87
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 452
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fed85f3de3ce12f45b0a7cf0b7da9fb8
+      internalID: 1139191591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_88
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 456
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a731a74232c72d64897b9b9b695d9bdb
+      internalID: -1876986089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_89
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 468
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b45bc4b3dd5bd34ab3207a26c89e58a
+      internalID: 1228128954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_90
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 468
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86d16d9782ee8a642913fe49fe138a1f
+      internalID: 1616761893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_91
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 452
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4593572c2e0d58418eb4f92244a5df8
+      internalID: -275132360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_92
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 370
+        width: 43
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1978161353c715d4794398d7e7fdc282
+      internalID: 1796869677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_93
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 370
+        width: 54
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d884d574f3d61b34e9818a623a8b9b27
+      internalID: 1597198243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_94
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 452
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29f54c81d1a7be04e8802f6826eba457
+      internalID: 1026924707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_95
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 454
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d23330e08729d694ea6a83e0d28245be
+      internalID: -99109606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_96
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 456
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4b14d01ace59e64c8ed202b684f64f2
+      internalID: 1208882694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_97
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 452
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e4389ece34d8ef4e92f9b6b853ea83e
+      internalID: 797440186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_98
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 451
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dedf39ae88d36d944a01ec997fe10d65
+      internalID: -791042206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_99
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 451
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3660acb14c9b9e041979a72b37754a71
+      internalID: 2147188621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_100
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 421
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b35cc7847e4a02347a9a4dc73477a660
+      internalID: -1362254512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_101
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 436
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4037058192283354eae5819a92871ba4
+      internalID: -989770814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_102
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 439
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2da8f0cf1a4aa24c821331d4456fbf6
+      internalID: -1393108523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_103
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 436
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fecfc3bc9f918e849b1d3e0d4c877e39
+      internalID: -1320626837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_104
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 421
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb57a4da5813ef44bbc09b2b8a923a95
+      internalID: -1629365410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_105
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 403
+        width: 66
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a3ca92aaf4e9d74a9fdc0411fa74eb3
+      internalID: 569421296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_106
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 445
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd975d984fbde334ebe0dc69d7346452
+      internalID: 161108246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_107
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 404
+        width: 52
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fe88333158f0664f9f78b9067782560
+      internalID: -953995972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_108
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 445
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f2cbca3543c49c4f90e746f504ca20a
+      internalID: -1870448902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_109
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 446
+        width: 16
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a44299c2530a9de4ab35d3c5c493077d
+      internalID: 1466908977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_110
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 437
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a1d42365888226498eed3a244fda37d
+      internalID: 1590980413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_111
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 437
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e69de110c50ea4f489e9a4354fa1f414
+      internalID: 1878431462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_112
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 431
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71f30a147468a8e41a5fbfcd5dedb21c
+      internalID: -998922516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_113
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 419
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e04442aaeae930c49ad7eff9fe6349dd
+      internalID: 1414274866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_114
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 421
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04415398f3de73e49b15dd04a75e9c8d
+      internalID: -1626376008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_115
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 419
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbdd8d83a0c8cf44288b52d1703b717a
+      internalID: -1116165040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_116
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 431
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bf99e18024e1c04cacca55cb87c052c
+      internalID: -1402208889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_117
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 425
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f17afb92a50202d428280976dbc38791
+      internalID: 927926646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_118
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 425
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bee1175022fa4742b6beb817944d288
+      internalID: -1888526291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_119
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 424
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2d005c57f99ee0438703ae8faae57e3
+      internalID: 181899598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_120
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 402
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07a09ef0ae1e97a4f8b37ef26b7073be
+      internalID: -1902241457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_121
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 413
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9f51beac47d3e541aff737f2a7346f2
+      internalID: 1119373657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_122
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 410
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 674bda8ffcda09241a024a7839d5cc30
+      internalID: 2090225983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_123
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 410
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3218d8657c9ad4843aa7e90d5de90809
+      internalID: 689602194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_124
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 413
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 442d461726bb3cb4ca099af370165b24
+      internalID: 1410230029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_125
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 402
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09861741270c8d748beaccfe8e4d5e46
+      internalID: 171017458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_126
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 402
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c48de8ac115497e4bb3f51de08291a7b
+      internalID: 1392586666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_127
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 402
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aead6ff53995d864980bb5a495644143
+      internalID: -922324611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_128
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 403
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32fcd7051edeee2469936310933eea04
+      internalID: -1236684895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_129
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 386
+        width: 96
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b35989f1c5b554345a8eb9fcffcee9fc
+      internalID: 737075077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_130
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 403
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17a346ebbee894840835a437b8633c4c
+      internalID: -62497715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_131
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 391
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d00a111e65ef7eb43bde186033802eb5
+      internalID: -1089480077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_132
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 388
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cecb1930ae87474a9db482df1fdd349
+      internalID: -119770411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_133
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 386
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0606099a9a045f74ba12adb8557a1934
+      internalID: 1191263827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_134
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 391
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b69e477af4db2df40b399069be5953a8
+      internalID: 1474546363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_135
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 391
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28892ee2f59f8574eb6da0d8bf6c7eb7
+      internalID: -1820183992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_136
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 386
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c19bd8f422d87b43b84f8725c448e9d
+      internalID: -1970971565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_137
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 388
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4beb29847c3c1084893c5e4f52e16bd1
+      internalID: 292792758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_138
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 391
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c3353307e872124e886bc5b8ef7850c
+      internalID: -108388302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_139
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 377
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb5faccfd9ec93d47b88b38ffb04cabd
+      internalID: -374391145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_140
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 373
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c4411792d2d1824c96836ceede01ea5
+      internalID: -1109564652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_141
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 373
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f5977104acf67b49923f24df4160f15
+      internalID: -95028852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_142
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 374
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 135b6c0c98e779346ac466d3217d3c3a
+      internalID: -1712511928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_143
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 374
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 580cff01b9222244c911418822924f7a
+      internalID: 808175124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_144
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 373
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38c3af40b5a477c42bc99efa2d31b6f5
+      internalID: 189364532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_145
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 373
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f38aea9d53bc2b6428e679b960103773
+      internalID: 1983623642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_146
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 377
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5877ffcaf1b7d54895f979e23445a12
+      internalID: 1578692668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_147
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 373
+        width: 100
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b053ce08f0bacf0449ede4114d39bfdd
+      internalID: -863312048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_148
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 373
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e49edb0ce05f42b4ab9933e0dfd53924
+      internalID: -1282417593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_149
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 323
+        width: 107
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60cf1c38471c9474a82d3f2e079b0851
+      internalID: -965163928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_150
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 325
+        width: 14
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99a176f1c2f40ef46a8192244c61b30e
+      internalID: -730242413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_151
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 325
+        width: 11
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7901f910dc4670d4da8143b032da1df6
+      internalID: -596532348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_152
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 325
+        width: 10
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2c35fb8eef9fff48b428f39e4433b84
+      internalID: 576233518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_153
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 329
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d3ef78841ab0554db0e65364c80a59e
+      internalID: -532348636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_154
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 276
+        width: 107
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b53b82924beeae94d801b9eb9993ddec
+      internalID: 76686243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_155
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 276
+        width: 107
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6c52abeb05c544468fbf17f386d953d
+      internalID: 415337200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_156
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 276
+        width: 107
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dceba171924a6e949a4957fba1c9372e
+      internalID: 1589489359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_157
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 276
+        width: 107
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d32a258102769744813984d6da3ba65
+      internalID: -112880348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_158
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 282
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39fca756ee0c2ea4d8b4e351eb67f144
+      internalID: -1298222058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_159
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 264
+        width: 28
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 909d725ec57824147b4d7e5a6c6f9de0
+      internalID: 125572348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_160
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 229
+        width: 107
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4775393d614629c40879baee03f4abe3
+      internalID: 1492357234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_161
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 228
+        width: 64
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efcc8b689e20bbc41b68335908edc1a9
+      internalID: -1575885366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_162
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 250
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f945a3d26cf1b904d86cf8e8261db958
+      internalID: -1569809970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_163
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 262
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41efa2550b19e9446a1139388b92e759
+      internalID: 1201922594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_164
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 238
+        width: 44
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3feb0d3b4525e1442a339953b0c20dd0
+      internalID: 1097825866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_165
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 248
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b427f4375fff82642a3ff8a96762d3a2
+      internalID: 1822191334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_166
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 247
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffb537e5f987a67459c303d0a15bd654
+      internalID: -1470569265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_167
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 222
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b07a07de90a45c4d88992f0517671d3
+      internalID: 410197472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_168
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 222
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfa505ffa89d70940991760d9189adce
+      internalID: 965760482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_169
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 222
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25bf86da9dc90024385f9cf6748dd0c0
+      internalID: 1428079875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_170
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 232
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3c7ea0b70ee1a24e8313bc18e539493
+      internalID: 1664722250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_171
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 184
+        width: 22
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dede54952f35a7f448b0df8a395979e4
+      internalID: -99509012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_172
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 182
+        width: 107
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18a0cf44c185bad49a68b0e56a140953
+      internalID: -250128958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_173
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 225
+        width: 18
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab8eff8a81590b04f9b9351df8e61430
+      internalID: -576628522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_174
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 212
+        width: 67
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d48d62739e5cfe140a9d284f1f8092a5
+      internalID: 833332817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_175
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 137
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8283cf37d34594142a83f1988647dbd6
+      internalID: -1712581729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_176
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 135
+        width: 107
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71a59cec7a2fdea4890aaeea4ea464cf
+      internalID: -1151998512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_177
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 165
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37fdb6b1f08b2f44582de8cb63f3967a
+      internalID: 593715311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_178
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 184
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff685aa39947c0f42a00f3103c986351
+      internalID: 2127557507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_179
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 155
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75a84d321b0ac664a95945bdb0139961
+      internalID: -246912157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_180
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 185
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62047c314bdcd4545b8535174249bc88
+      internalID: 482240095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_181
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 152
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 459cd8ef58620004192e83a9a24691ca
+      internalID: -687025402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_182
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 152
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 183c710e9c6cb7449a4d0133d730f678
+      internalID: 1949868868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_183
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 185
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68eace73a322b67499cecaf64f2e61ed
+      internalID: -1455026259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_184
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 161
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65fa89b6dcf7c2749bf61c7dc1325532
+      internalID: 94422762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_185
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 185
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8343712afe8f93a47b9f53537ef2bda3
+      internalID: -664204501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_186
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 163
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec877e5f8362f524f912f97f0dcba970
+      internalID: 1772067333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_187
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 185
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e306ca301f650e948a599dbcb16222ac
+      internalID: 1158820476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_188
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 163
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fad0132a8e6dbe440ad93e878b2a9eee
+      internalID: -101229989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_189
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 185
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dcf21ce5487a8443bd9e5a2c59c018c
+      internalID: -1357814234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_190
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 161
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 335fc7c71801d0946a51db342153e93f
+      internalID: -516822326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_191
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 166
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e53f54b6351c76442b0fbafaa699e094
+      internalID: 1817772461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_192
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 155
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b274ba2b9d4dff649aa9fc16b2c44dd6
+      internalID: 80170944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_193
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 152
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cee5feb19dc11094b8e009c84967289c
+      internalID: -1747770762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_194
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 153
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64981287a9f9b194a9ad0932661d5f70
+      internalID: -2078238368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_195
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 90
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cadd38c9c886cf4baaba297a4598c69
+      internalID: -1499517459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_196
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 103
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b55f02cef6d9ced459c9258de09ee244
+      internalID: -1137268625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_197
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 121
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e4904513a20f3d4582b3165328be991
+      internalID: 613938241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_198
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 119
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c815fe5cadb869f47a7ac84fe4a95b54
+      internalID: 1385049947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_199
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 119
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 478eee1498e441b4d96b025c410e2d4a
+      internalID: -335642224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_200
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 126
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe2bc880b90883e4fb4ed995dd995b1f
+      internalID: 1502950502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_201
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 122
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c439601134e192428b13aa81cdc00cc
+      internalID: -629268676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_202
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 121
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b672b0a445d20a044917203d839050d1
+      internalID: 1188441559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_203
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 120
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6782b23f3e9138a47b32b44e7c95b6dd
+      internalID: -824445647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_204
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 97
+        width: 59
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba186bf379f2388499eaa37f329dc6c5
+      internalID: -1912816018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_205
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 82
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59ac485942492c34fb2fa00a3782b59d
+      internalID: -175765179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_206
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 88
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 380501318cf772443991dba68e9339df
+      internalID: 2139235480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_207
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 86
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ede1df701fe5424e8a5863969bb7707
+      internalID: -1077383062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_208
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 86
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42eddf2f85fabfe4d968296f1f3598a3
+      internalID: -145499396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_209
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 91
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e3bffa4e54815948858aeda6b87f5cf
+      internalID: 796930842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_210
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 85
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2f9b6bfc5e5bb2478952151927d8667
+      internalID: -3256307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_211
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 84
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c38e932ede87e2d4aa71c83d235be191
+      internalID: -909066967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_212
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 85
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57608fb0408fb82419da2418aa69bd5c
+      internalID: 2111370954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_213
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 43
+        width: 17
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd53cbd2e0e54c24c8c79b2eeb3c3eb5
+      internalID: -2027333211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_214
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 27
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 837fab25281818b44b8be8c9859ffe85
+      internalID: -1121056586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_215
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 53
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acd06f8d21fc40c4aa6a61eb17525230
+      internalID: 1256358403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_216
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 55
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2145a26a37c70044be508e1b722110f
+      internalID: 180964041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_217
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 53
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ff0efe3f4d6c0c4ca05c5aa4e8febae
+      internalID: -1962112647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_218
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 53
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d702d5e394178b4cb9ea849e113ef24
+      internalID: 54710427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_219
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 57
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0f28533681483b418a7f62571017d1b
+      internalID: 1172427287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_220
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 50
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea4dff5837ff31d49b309e064291e0e6
+      internalID: 1741815644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_221
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 53
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 059658e4477d8b94aae0f1449d113faf
+      internalID: 483717247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_222
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 54
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cef637a0997b40f41aadb624aeb71119
+      internalID: -1484090646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_223
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39512dc43a6fc164b92c67ea5759d668
+      internalID: -500364634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_224
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6
+        width: 103
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72ce7f0d409d7fc488ba4db3312a2b02
+      internalID: 1492562604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_225
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 051ea973b0c319f49aaebf659b321698
+      internalID: -140335801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_226
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 228e97ccc4b3b4040a170b3437d9e45d
+      internalID: 2111811637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_227
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c4f5dbe688b27148a810e70159e1f63
+      internalID: 385323711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_228
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e4b531e3b2d9424ebe6820903fba7d1
+      internalID: -482544195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_229
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f09f954e5b8bc54b8b3a19422b41ed8
+      internalID: -1540314818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_230
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1
+        width: 13
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f5e69590f3b4d64e8054f2ea8604632
+      internalID: -270494340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_231
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 13
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6d836edfaa5e3547ab727c85e9cfa01
+      internalID: 1363404880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_232
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 16
+        width: 32
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d693e9b2dddf6542850a803778c73c4
+      internalID: -194122548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_233
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 7
+        width: 32
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d011f0375d8a37458a2eebc55005b24
+      internalID: 569112223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_234
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 4
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4d0ae57bf362d442971e755facd0f6d
+      internalID: -1401561094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_235
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 22
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d95e07f55a1cca84d88562b34d672b4d
+      internalID: -1166431879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_236
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 5
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e50d4cc90eed02842b579b90030e6549
+      internalID: -968595812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_237
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 6
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a43b13fe06c45745b6f4e979de65c79
+      internalID: -365209837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_238
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 22
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8542e467ab0524419d82c78fa80ad11
+      internalID: -1373352748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_239
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 5
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60a1e6a0a9ff6f9409012139b3c0e53a
+      internalID: 282366591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_240
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 2
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b19c8cd8087af7d4ea1362f37df5e769
+      internalID: -1489034610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_241
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1
+        width: 16
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf5c8a8a13777d94a984d1bcf04389fc
+      internalID: -252384664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_242
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0ba026ca7f09c9429666da093954132
+      internalID: 2015919934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_243
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 3
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebb0b4bc8a1b7834b854a4e7e3318c36
+      internalID: 1233217959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_244
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 24
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c59cb52c2cd1e14f8a828dff892c971
+      internalID: -1516721730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_245
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 16
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bf3b67006b9093409f85023a9aea680
+      internalID: -1760849585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_246
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 22
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8372fa228f3fcc44eb9957e7bfecbd09
+      internalID: 1886205565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rmCrimeScene2_247
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 25
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3bc23a8650ca7d49932a9fc458b2254
+      internalID: -824973635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      rmCrimeScene2_0: -789922877
+      rmCrimeScene2_1: -878207731
+      rmCrimeScene2_10: -658329579
+      rmCrimeScene2_100: -1362254512
+      rmCrimeScene2_101: -989770814
+      rmCrimeScene2_102: -1393108523
+      rmCrimeScene2_103: -1320626837
+      rmCrimeScene2_104: -1629365410
+      rmCrimeScene2_105: 569421296
+      rmCrimeScene2_106: 161108246
+      rmCrimeScene2_107: -953995972
+      rmCrimeScene2_108: -1870448902
+      rmCrimeScene2_109: 1466908977
+      rmCrimeScene2_11: -1492569433
+      rmCrimeScene2_110: 1590980413
+      rmCrimeScene2_111: 1878431462
+      rmCrimeScene2_112: -998922516
+      rmCrimeScene2_113: 1414274866
+      rmCrimeScene2_114: -1626376008
+      rmCrimeScene2_115: -1116165040
+      rmCrimeScene2_116: -1402208889
+      rmCrimeScene2_117: 927926646
+      rmCrimeScene2_118: -1888526291
+      rmCrimeScene2_119: 181899598
+      rmCrimeScene2_12: -1067732984
+      rmCrimeScene2_120: -1902241457
+      rmCrimeScene2_121: 1119373657
+      rmCrimeScene2_122: 2090225983
+      rmCrimeScene2_123: 689602194
+      rmCrimeScene2_124: 1410230029
+      rmCrimeScene2_125: 171017458
+      rmCrimeScene2_126: 1392586666
+      rmCrimeScene2_127: -922324611
+      rmCrimeScene2_128: -1236684895
+      rmCrimeScene2_129: 737075077
+      rmCrimeScene2_13: 1990860260
+      rmCrimeScene2_130: -62497715
+      rmCrimeScene2_131: -1089480077
+      rmCrimeScene2_132: -119770411
+      rmCrimeScene2_133: 1191263827
+      rmCrimeScene2_134: 1474546363
+      rmCrimeScene2_135: -1820183992
+      rmCrimeScene2_136: -1970971565
+      rmCrimeScene2_137: 292792758
+      rmCrimeScene2_138: -108388302
+      rmCrimeScene2_139: -374391145
+      rmCrimeScene2_14: -654117320
+      rmCrimeScene2_140: -1109564652
+      rmCrimeScene2_141: -95028852
+      rmCrimeScene2_142: -1712511928
+      rmCrimeScene2_143: 808175124
+      rmCrimeScene2_144: 189364532
+      rmCrimeScene2_145: 1983623642
+      rmCrimeScene2_146: 1578692668
+      rmCrimeScene2_147: -863312048
+      rmCrimeScene2_148: -1282417593
+      rmCrimeScene2_149: -965163928
+      rmCrimeScene2_15: 1417105111
+      rmCrimeScene2_150: -730242413
+      rmCrimeScene2_151: -596532348
+      rmCrimeScene2_152: 576233518
+      rmCrimeScene2_153: -532348636
+      rmCrimeScene2_154: 76686243
+      rmCrimeScene2_155: 415337200
+      rmCrimeScene2_156: 1589489359
+      rmCrimeScene2_157: -112880348
+      rmCrimeScene2_158: -1298222058
+      rmCrimeScene2_159: 125572348
+      rmCrimeScene2_16: 1048905897
+      rmCrimeScene2_160: 1492357234
+      rmCrimeScene2_161: -1575885366
+      rmCrimeScene2_162: -1569809970
+      rmCrimeScene2_163: 1201922594
+      rmCrimeScene2_164: 1097825866
+      rmCrimeScene2_165: 1822191334
+      rmCrimeScene2_166: -1470569265
+      rmCrimeScene2_167: 410197472
+      rmCrimeScene2_168: 965760482
+      rmCrimeScene2_169: 1428079875
+      rmCrimeScene2_17: -144034175
+      rmCrimeScene2_170: 1664722250
+      rmCrimeScene2_171: -99509012
+      rmCrimeScene2_172: -250128958
+      rmCrimeScene2_173: -576628522
+      rmCrimeScene2_174: 833332817
+      rmCrimeScene2_175: -1712581729
+      rmCrimeScene2_176: -1151998512
+      rmCrimeScene2_177: 593715311
+      rmCrimeScene2_178: 2127557507
+      rmCrimeScene2_179: -246912157
+      rmCrimeScene2_18: 954900200
+      rmCrimeScene2_180: 482240095
+      rmCrimeScene2_181: -687025402
+      rmCrimeScene2_182: 1949868868
+      rmCrimeScene2_183: -1455026259
+      rmCrimeScene2_184: 94422762
+      rmCrimeScene2_185: -664204501
+      rmCrimeScene2_186: 1772067333
+      rmCrimeScene2_187: 1158820476
+      rmCrimeScene2_188: -101229989
+      rmCrimeScene2_189: -1357814234
+      rmCrimeScene2_19: 1636111708
+      rmCrimeScene2_190: -516822326
+      rmCrimeScene2_191: 1817772461
+      rmCrimeScene2_192: 80170944
+      rmCrimeScene2_193: -1747770762
+      rmCrimeScene2_194: -2078238368
+      rmCrimeScene2_195: -1499517459
+      rmCrimeScene2_196: -1137268625
+      rmCrimeScene2_197: 613938241
+      rmCrimeScene2_198: 1385049947
+      rmCrimeScene2_199: -335642224
+      rmCrimeScene2_2: 1179460024
+      rmCrimeScene2_20: -1248622350
+      rmCrimeScene2_200: 1502950502
+      rmCrimeScene2_201: -629268676
+      rmCrimeScene2_202: 1188441559
+      rmCrimeScene2_203: -824445647
+      rmCrimeScene2_204: -1912816018
+      rmCrimeScene2_205: -175765179
+      rmCrimeScene2_206: 2139235480
+      rmCrimeScene2_207: -1077383062
+      rmCrimeScene2_208: -145499396
+      rmCrimeScene2_209: 796930842
+      rmCrimeScene2_21: -954987906
+      rmCrimeScene2_210: -3256307
+      rmCrimeScene2_211: -909066967
+      rmCrimeScene2_212: 2111370954
+      rmCrimeScene2_213: -2027333211
+      rmCrimeScene2_214: -1121056586
+      rmCrimeScene2_215: 1256358403
+      rmCrimeScene2_216: 180964041
+      rmCrimeScene2_217: -1962112647
+      rmCrimeScene2_218: 54710427
+      rmCrimeScene2_219: 1172427287
+      rmCrimeScene2_22: 1201486104
+      rmCrimeScene2_220: 1741815644
+      rmCrimeScene2_221: 483717247
+      rmCrimeScene2_222: -1484090646
+      rmCrimeScene2_223: -500364634
+      rmCrimeScene2_224: 1492562604
+      rmCrimeScene2_225: -140335801
+      rmCrimeScene2_226: 2111811637
+      rmCrimeScene2_227: 385323711
+      rmCrimeScene2_228: -482544195
+      rmCrimeScene2_229: -1540314818
+      rmCrimeScene2_23: 1097975776
+      rmCrimeScene2_230: -270494340
+      rmCrimeScene2_231: 1363404880
+      rmCrimeScene2_232: -194122548
+      rmCrimeScene2_233: 569112223
+      rmCrimeScene2_234: -1401561094
+      rmCrimeScene2_235: -1166431879
+      rmCrimeScene2_236: -968595812
+      rmCrimeScene2_237: -365209837
+      rmCrimeScene2_238: -1373352748
+      rmCrimeScene2_239: 282366591
+      rmCrimeScene2_24: 1716799267
+      rmCrimeScene2_240: -1489034610
+      rmCrimeScene2_241: -252384664
+      rmCrimeScene2_242: 2015919934
+      rmCrimeScene2_243: 1233217959
+      rmCrimeScene2_244: -1516721730
+      rmCrimeScene2_245: -1760849585
+      rmCrimeScene2_246: 1886205565
+      rmCrimeScene2_247: -824973635
+      rmCrimeScene2_25: 583658062
+      rmCrimeScene2_26: -1993237625
+      rmCrimeScene2_27: 338795858
+      rmCrimeScene2_28: -845353762
+      rmCrimeScene2_29: -1601715318
+      rmCrimeScene2_3: 681224496
+      rmCrimeScene2_30: -1624942579
+      rmCrimeScene2_31: 1458615935
+      rmCrimeScene2_32: 1907148096
+      rmCrimeScene2_33: -2012841334
+      rmCrimeScene2_34: -1241846651
+      rmCrimeScene2_35: -1259515260
+      rmCrimeScene2_36: -2071900251
+      rmCrimeScene2_37: -1546814541
+      rmCrimeScene2_38: -1465714053
+      rmCrimeScene2_39: 2021437619
+      rmCrimeScene2_4: -724188485
+      rmCrimeScene2_40: 923850031
+      rmCrimeScene2_41: 2011099034
+      rmCrimeScene2_42: -159800730
+      rmCrimeScene2_43: 929071171
+      rmCrimeScene2_44: -1874766025
+      rmCrimeScene2_45: -2144689313
+      rmCrimeScene2_46: 1235272338
+      rmCrimeScene2_47: 220834334
+      rmCrimeScene2_48: -1060888980
+      rmCrimeScene2_49: -847896130
+      rmCrimeScene2_5: -1939563200
+      rmCrimeScene2_50: 769000007
+      rmCrimeScene2_51: 993765978
+      rmCrimeScene2_52: 469113980
+      rmCrimeScene2_53: -1006121135
+      rmCrimeScene2_54: 645103227
+      rmCrimeScene2_55: 2092250336
+      rmCrimeScene2_56: -53489469
+      rmCrimeScene2_57: 308239133
+      rmCrimeScene2_58: -2041586151
+      rmCrimeScene2_59: 857190624
+      rmCrimeScene2_6: -212001962
+      rmCrimeScene2_60: -420930212
+      rmCrimeScene2_61: -86959601
+      rmCrimeScene2_62: 136391043
+      rmCrimeScene2_63: -863275553
+      rmCrimeScene2_64: -2082496472
+      rmCrimeScene2_65: 1586141631
+      rmCrimeScene2_66: 1132938426
+      rmCrimeScene2_67: 511793357
+      rmCrimeScene2_68: 1330281290
+      rmCrimeScene2_69: -1770796798
+      rmCrimeScene2_7: 1916375503
+      rmCrimeScene2_70: -291619206
+      rmCrimeScene2_71: 525352895
+      rmCrimeScene2_72: 854547061
+      rmCrimeScene2_73: -1260070533
+      rmCrimeScene2_74: 1524122561
+      rmCrimeScene2_75: 747591085
+      rmCrimeScene2_76: 93042124
+      rmCrimeScene2_77: -947982588
+      rmCrimeScene2_78: 410115665
+      rmCrimeScene2_79: 886503889
+      rmCrimeScene2_8: 499253771
+      rmCrimeScene2_80: -1621927270
+      rmCrimeScene2_81: -1351925219
+      rmCrimeScene2_82: -1208833907
+      rmCrimeScene2_83: 734837322
+      rmCrimeScene2_84: -1958333279
+      rmCrimeScene2_85: -1670977832
+      rmCrimeScene2_86: 384920680
+      rmCrimeScene2_87: 1139191591
+      rmCrimeScene2_88: -1876986089
+      rmCrimeScene2_89: 1228128954
+      rmCrimeScene2_9: 1740412630
+      rmCrimeScene2_90: 1616761893
+      rmCrimeScene2_91: -275132360
+      rmCrimeScene2_92: 1796869677
+      rmCrimeScene2_93: 1597198243
+      rmCrimeScene2_94: 1026924707
+      rmCrimeScene2_95: -99109606
+      rmCrimeScene2_96: 1208882694
+      rmCrimeScene2_97: 797440186
+      rmCrimeScene2_98: -791042206
+      rmCrimeScene2_99: 2147188621
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
